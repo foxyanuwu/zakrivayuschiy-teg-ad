@@ -3,7 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Закрывающий тег — страница воспоминаний о пути обучения вёрстке: от фритрека до «Сейчас я здесь»."
+    />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +17,420 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header">
+      <h1 class="header__title">
+        <span class="header__logo" aria-hidden="true">&lt;/HTML&gt;</span>
+        <span class="header__subtitle">закрывающий тег</span>
+      </h1>
+    </header>
+
+    <main class="cards">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <figure class="card__figure">
+          <img
+            class="card__image card__image_filter_original"
+            src="./images/food-truck-1800.png"
+            srcset="./images/food-truck-450.png 450w, ./images/food-truck-1800.png 1800w"
+            sizes="(min-width: 700px) 1059px, 152vw"
+            alt="Пиксельная иллюстрация: фургон с едой стоит на ночной улице"
+            width="1800"
+            height="1200"
+            loading="lazy"
+          />
+          <p class="card__label" aria-hidden="true">&lt;/HTML&gt;</p>
+        </figure>
+        <div class="card__content">
+          <div class="card__text">
+            <p class="card__paragraph">
+              Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться
+              на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.
+            </p>
+            <p class="card__paragraph">Место для ваших воспоминаний о начале обучения.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" viewBox="-2 -2 13 12" width="39" height="36" aria-hidden="true" focusable="false">
+                <path class="like-icon__glow" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h9v1h-9zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" />
+                <g class="like-icon__heart">
+                  <path class="like-icon__background" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__fill" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__outline" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+                  <path class="like-icon__shine" d="M2 1h1v1h-1zM1 2h1v1h-1z" />
+                </g>
+                <g class="like-icon__sparkles">
+                  <path class="like-icon__sparkle like-icon__sparkle_first" d="M-1 -1h1v1h-1zM9 -1h1v1h-1zM-2 3h1v1h-1zM10 3h1v1h-1z" />
+                  <path class="like-icon__sparkle like-icon__sparkle_second" d="M4 -2h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1z" />
+                </g>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <figure class="card__figure">
+          <img
+            class="card__image card__image_filter_dusk"
+            src="./images/food-truck-1800.png"
+            srcset="./images/food-truck-450.png 450w, ./images/food-truck-1800.png 1800w"
+            sizes="(min-width: 700px) 1059px, 152vw"
+            alt="Пиксельная иллюстрация: фургон с едой в приглушённых серых тонах"
+            width="1800"
+            height="1200"
+            loading="lazy"
+          />
+          <p class="card__label" aria-hidden="true">&lt;/HTML&gt;</p>
+        </figure>
+        <div class="card__content">
+          <div class="card__text">
+            <p class="card__paragraph">
+              На первых этапах мы работали со страхами и сомнениями, которые часто испытывают новички.
+              Один из них — страх перед чистым листом. Это, конечно же, намного сложнее, чем боязнь
+              куска бумаги. Часто за этим ощущением скрываются более глубокие вопросы: с чего начать? а
+              вдруг будет слишком сложно? что, если я не справлюсь?
+            </p>
+            <p class="card__paragraph">Место для ваших воспоминаний о начале первого спринта.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" viewBox="-2 -2 13 12" width="39" height="36" aria-hidden="true" focusable="false">
+                <path class="like-icon__glow" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h9v1h-9zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" />
+                <g class="like-icon__heart">
+                  <path class="like-icon__background" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__fill" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__outline" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+                  <path class="like-icon__shine" d="M2 1h1v1h-1zM1 2h1v1h-1z" />
+                </g>
+                <g class="like-icon__sparkles">
+                  <path class="like-icon__sparkle like-icon__sparkle_first" d="M-1 -1h1v1h-1zM9 -1h1v1h-1zM-2 3h1v1h-1zM10 3h1v1h-1z" />
+                  <path class="like-icon__sparkle like-icon__sparkle_second" d="M4 -2h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1z" />
+                </g>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <figure class="card__figure">
+          <img
+            class="card__image card__image_filter_pink"
+            src="./images/food-truck-1800.png"
+            srcset="./images/food-truck-450.png 450w, ./images/food-truck-1800.png 1800w"
+            sizes="(min-width: 700px) 1059px, 152vw"
+            alt="Пиксельная иллюстрация: фургон с едой в ярких розово-фиолетовых тонах"
+            width="1800"
+            height="1200"
+            loading="lazy"
+          />
+          <p class="card__label" aria-hidden="true">&lt;/HTML&gt;</p>
+        </figure>
+        <div class="card__content">
+          <div class="card__text">
+            <p class="card__paragraph">
+              Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро померкнуть
+              и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться успехами и поверить в
+              себя.
+            </p>
+            <p class="card__paragraph">Место для ваших воспоминаний об окончании первого спринта.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" viewBox="-2 -2 13 12" width="39" height="36" aria-hidden="true" focusable="false">
+                <path class="like-icon__glow" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h9v1h-9zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" />
+                <g class="like-icon__heart">
+                  <path class="like-icon__background" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__fill" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__outline" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+                  <path class="like-icon__shine" d="M2 1h1v1h-1zM1 2h1v1h-1z" />
+                </g>
+                <g class="like-icon__sparkles">
+                  <path class="like-icon__sparkle like-icon__sparkle_first" d="M-1 -1h1v1h-1zM9 -1h1v1h-1zM-2 3h1v1h-1zM10 3h1v1h-1z" />
+                  <path class="like-icon__sparkle like-icon__sparkle_second" d="M4 -2h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1z" />
+                </g>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <figure class="card__figure">
+          <img
+            class="card__image card__image_filter_violet"
+            src="./images/food-truck-1800.png"
+            srcset="./images/food-truck-450.png 450w, ./images/food-truck-1800.png 1800w"
+            sizes="(min-width: 700px) 1059px, 152vw"
+            alt="Пиксельная иллюстрация: фургон с едой в тёмных фиолетовых тонах"
+            width="1800"
+            height="1200"
+            loading="lazy"
+          />
+          <p class="card__label" aria-hidden="true">&lt;/HTML&gt;</p>
+        </figure>
+        <div class="card__content">
+          <div class="card__text">
+            <p class="card__paragraph">
+              На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как много
+              ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он недостижим. А,
+              может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы сделать идеально,
+              старались просто сделать.
+            </p>
+            <p class="card__paragraph">Место для ваших воспоминаний о начале второго спринта.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" viewBox="-2 -2 13 12" width="39" height="36" aria-hidden="true" focusable="false">
+                <path class="like-icon__glow" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h9v1h-9zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" />
+                <g class="like-icon__heart">
+                  <path class="like-icon__background" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__fill" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__outline" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+                  <path class="like-icon__shine" d="M2 1h1v1h-1zM1 2h1v1h-1z" />
+                </g>
+                <g class="like-icon__sparkles">
+                  <path class="like-icon__sparkle like-icon__sparkle_first" d="M-1 -1h1v1h-1zM9 -1h1v1h-1zM-2 3h1v1h-1zM10 3h1v1h-1z" />
+                  <path class="like-icon__sparkle like-icon__sparkle_second" d="M4 -2h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1z" />
+                </g>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <figure class="card__figure">
+          <img
+            class="card__image card__image_filter_mint"
+            src="./images/food-truck-1800.png"
+            srcset="./images/food-truck-450.png 450w, ./images/food-truck-1800.png 1800w"
+            sizes="(min-width: 700px) 1059px, 152vw"
+            alt="Пиксельная иллюстрация: фургон с едой в светлых бирюзовых тонах"
+            width="1800"
+            height="1200"
+            loading="lazy"
+          />
+          <p class="card__label" aria-hidden="true">&lt;/HTML&gt;</p>
+        </figure>
+        <div class="card__content">
+          <div class="card__text">
+            <p class="card__paragraph">
+              Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали, что одни против
+              целого мира). Вас окружали одногруппники, команда сопровождения и просто близкие люди,
+              которым можно пожаловаться, если очередной макет просто так не поддавался. Осваивать что-то
+              новое легче, когда рядом есть единомышленники, не правда ли?
+            </p>
+            <p class="card__paragraph">Место для ваших воспоминаний об окончании второго спринта.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" viewBox="-2 -2 13 12" width="39" height="36" aria-hidden="true" focusable="false">
+                <path class="like-icon__glow" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h9v1h-9zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" />
+                <g class="like-icon__heart">
+                  <path class="like-icon__background" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__fill" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__outline" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+                  <path class="like-icon__shine" d="M2 1h1v1h-1zM1 2h1v1h-1z" />
+                </g>
+                <g class="like-icon__sparkles">
+                  <path class="like-icon__sparkle like-icon__sparkle_first" d="M-1 -1h1v1h-1zM9 -1h1v1h-1zM-2 3h1v1h-1zM10 3h1v1h-1z" />
+                  <path class="like-icon__sparkle like-icon__sparkle_second" d="M4 -2h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1z" />
+                </g>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <figure class="card__figure">
+          <img
+            class="card__image card__image_filter_sepia"
+            src="./images/food-truck-1800.png"
+            srcset="./images/food-truck-450.png 450w, ./images/food-truck-1800.png 1800w"
+            sizes="(min-width: 700px) 1059px, 152vw"
+            alt="Пиксельная иллюстрация: фургон с едой в тёплых сепийных тонах"
+            width="1800"
+            height="1200"
+            loading="lazy"
+          />
+          <p class="card__label" aria-hidden="true">&lt;/HTML&gt;</p>
+        </figure>
+        <div class="card__content">
+          <div class="card__text">
+            <p class="card__paragraph">
+              На этом курсе вы постоянно решали разные задачи. В какой-то момент вам могло показаться,
+              что решения просто иссякли. Значит, пришло время посмотреть на задачу под другим углом.
+            </p>
+            <p class="card__paragraph">Место для ваших воспоминаний о начале третьего спринта.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" viewBox="-2 -2 13 12" width="39" height="36" aria-hidden="true" focusable="false">
+                <path class="like-icon__glow" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h9v1h-9zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" />
+                <g class="like-icon__heart">
+                  <path class="like-icon__background" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__fill" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__outline" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+                  <path class="like-icon__shine" d="M2 1h1v1h-1zM1 2h1v1h-1z" />
+                </g>
+                <g class="like-icon__sparkles">
+                  <path class="like-icon__sparkle like-icon__sparkle_first" d="M-1 -1h1v1h-1zM9 -1h1v1h-1zM-2 3h1v1h-1zM10 3h1v1h-1z" />
+                  <path class="like-icon__sparkle like-icon__sparkle_second" d="M4 -2h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1z" />
+                </g>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <figure class="card__figure">
+          <img
+            class="card__image card__image_filter_blur"
+            src="./images/food-truck-1800.png"
+            srcset="./images/food-truck-450.png 450w, ./images/food-truck-1800.png 1800w"
+            sizes="(min-width: 700px) 1059px, 152vw"
+            alt="Пиксельная иллюстрация: размытый фургон с едой, будто смотришь сквозь слёзы"
+            width="1800"
+            height="1200"
+            loading="lazy"
+          />
+          <p class="card__label" aria-hidden="true">&lt;/HTML&gt;</p>
+        </figure>
+        <div class="card__content">
+          <div class="card__text">
+            <p class="card__paragraph">
+              Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и
+              проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться, и жизнь
+              не забыть пожить. В такие моменты очень нужна концентрация. Вспомните, откуда вы её
+              черпали.
+            </p>
+            <p class="card__paragraph">Место для ваших воспоминаний об окончании третьего спринта.</p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" viewBox="-2 -2 13 12" width="39" height="36" aria-hidden="true" focusable="false">
+                <path class="like-icon__glow" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h9v1h-9zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" />
+                <g class="like-icon__heart">
+                  <path class="like-icon__background" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__fill" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__outline" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+                  <path class="like-icon__shine" d="M2 1h1v1h-1zM1 2h1v1h-1z" />
+                </g>
+                <g class="like-icon__sparkles">
+                  <path class="like-icon__sparkle like-icon__sparkle_first" d="M-1 -1h1v1h-1zM9 -1h1v1h-1zM-2 3h1v1h-1zM10 3h1v1h-1z" />
+                  <path class="like-icon__sparkle like-icon__sparkle_second" d="M4 -2h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1z" />
+                </g>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <figure class="card__figure">
+          <img
+            class="card__image card__image_filter_rust"
+            src="./images/food-truck-1800.png"
+            srcset="./images/food-truck-450.png 450w, ./images/food-truck-1800.png 1800w"
+            sizes="(min-width: 700px) 1059px, 152vw"
+            alt="Пиксельная иллюстрация: фургон с едой в красно-зелёных тонах"
+            width="1800"
+            height="1200"
+            loading="lazy"
+          />
+          <p class="card__label" aria-hidden="true">&lt;/HTML&gt;</p>
+        </figure>
+        <div class="card__content">
+          <div class="card__text">
+            <p class="card__paragraph">
+              Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых, впереди ещё
+              много материала про «красотищу». Во-вторых, с окончанием курса учёба не заканчивается.
+              Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его полностью не получится,
+              но это тот случай, когда важен сам процесс познания. Ведь часто путь — и есть результат.
+            </p>
+            <p class="card__paragraph">
+              Место, чтобы остановиться, подумать и написать, что вы чувствуете в этой точке пути.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+              <svg class="like-icon" viewBox="-2 -2 13 12" width="39" height="36" aria-hidden="true" focusable="false">
+                <path class="like-icon__glow" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h9v1h-9zM0 2h9v1h-9zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v1h-1z" />
+                <g class="like-icon__heart">
+                  <path class="like-icon__background" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__fill" d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h7v1h-7zM1 3h7v1h-7zM2 4h5v1h-5zM3 5h3v1h-3zM4 6h1v1h-1z" />
+                  <path class="like-icon__outline" d="M1 0h3v1h-3zM5 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1z" />
+                  <path class="like-icon__shine" d="M2 1h1v1h-1zM1 2h1v1h-1z" />
+                </g>
+                <g class="like-icon__sparkles">
+                  <path class="like-icon__sparkle like-icon__sparkle_first" d="M-1 -1h1v1h-1zM9 -1h1v1h-1zM-2 3h1v1h-1zM10 3h1v1h-1z" />
+                  <path class="like-icon__sparkle like-icon__sparkle_second" d="M4 -2h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM4 9h1v1h-1z" />
+                </g>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <button class="button footer__save-button" type="button">
+        <svg class="button__icon" width="21" height="21" aria-hidden="true" focusable="false">
+          <use href="./svg/sprite.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </footer>
+
+    <dialog class="dialog" aria-labelledby="dialog-text">
+      <div class="dialog__content">
+        <svg class="dialog__icon" width="39" height="39" aria-hidden="true" focusable="false">
+          <use href="./svg/sprite.svg#floppy"></use>
+        </svg>
+        <p class="dialog__text" id="dialog-text">Вставьте дискету, чтобы продолжить</p>
+      </div>
+      <form class="dialog__form" method="dialog">
+        <button class="button dialog__button" type="submit">
+          <span class="button__text">ок</span>
+        </button>
+      </form>
+    </dialog>
+
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>

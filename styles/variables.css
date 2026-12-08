@@ -1,1 +1,50 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+/* Значения переменных в исходном состоянии (мобильная версия)
+и их изменения в зависимости от ширины устройства */
+:root {
+  /* цвета */
+  --color-main: #000;
+  --color-background: #fff;
+  --color-like: #f00;
+  --color-backdrop: rgb(0 0 0 / 0.75);
+  --color-page-top: #e7e7e7;
+  --color-page-bottom: #1a1a1a;
+  --color-page-fallback: #808080;
+
+  /* шрифты */
+  --font-text: "Inter", Arial, sans-serif;
+  --font-pixel: "Press Start 2P", "Courier New", monospace;
+
+  /* размеры и отступы */
+  --border-width: 2px;
+  --content-max-width: 700px;
+  --content-padding: 25px;
+  --cards-gap: 50px;
+  --page-padding-block: 100px;
+  --header-gap: 100px;
+  --header-min-height: 327px;
+
+  /* шапка */
+  --logo-font-size: clamp(2rem, 13vw, 4.0625rem);
+  --subtitle-font-size: 0.875rem;
+
+  /* кнопка «Сохранить на память» */
+  --save-button-direction: column;
+  --button-icon-size: 28px;
+
+  /* диалог */
+  --dialog-padding-inline: 38px;
+
+  /* анимации */
+  --transition-duration: 0.3s;
+}
+
+@media (width >= 48em) {
+  :root {
+    --header-gap: 98px;
+    --header-min-height: 368px;
+    --subtitle-font-size: 1.4375rem;
+    --save-button-direction: row;
+    --button-icon-size: 21px;
+    --dialog-padding-inline: 28px;
+  }
+}
